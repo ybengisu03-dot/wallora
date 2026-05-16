@@ -16,8 +16,8 @@ export const metadata = {
   title: "Wallora | Premium 4K Wallpapers",
   description:
     "Discover futuristic, dark and aesthetic 4K wallpapers crafted for premium digital experiences.",
-    verification: {
-      google: "k5f1TPRF23Fc7XPbpqq9u7A_n-03EEy9WweNK7A1sP0",
+  verification: {
+    google: "k5f1TPRF23Fc7XPbpqq9u7A_n-03EEy9WweNK7A1sP0",
   },
 };
 
